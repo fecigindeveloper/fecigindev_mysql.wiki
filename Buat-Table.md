@@ -9,8 +9,8 @@ CREATE TABLE `test`.`mytable`
 )
 ```
 dalam kasus ini kita mengunakan database test<br>
-untuk 'id' 'nama' 'umur' itu adalah nama colum untuk table kita dan yang di sebelah kirinya adalah type datanya ada beberapa type data dalam 
-1. mysql _numeric types
+untuk 'id' 'nama' 'umur' itu adalah nama colum untuk table kita dan yang di sebelah kirinya adalah type datanya ada beberapa type data dalam mysql
+1. numeric types
 2. date and time types
 3. string (character and byte) types
 
