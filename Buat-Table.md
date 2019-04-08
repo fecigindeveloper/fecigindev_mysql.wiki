@@ -8,3 +8,4 @@ CREATE TABLE `test`.`mytable`
 	PRIMARY KEY (`id`)
 )
 ```
+normalnya seperti itu untuk membuat table di mysql
