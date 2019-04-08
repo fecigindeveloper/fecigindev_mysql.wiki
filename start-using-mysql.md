@@ -1,0 +1,1 @@
+untuk mengunakan mysql database anda harus mempunyai databasenya terlebih dahulu
