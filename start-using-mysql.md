@@ -1,2 +1,2 @@
 untuk mengunakan mysql database anda harus mempunyai databasenya terlebih dahulu
-untuk pemuka saya sarankan anda mengunakan mysql xampp server silahkan download di sini <a href="https://www.apachefriends.org/download.html>xampp</a>
+untuk pemuka saya sarankan anda mengunakan mysql xampp server silahkan download di sini [xampp](https://www.apachefriends.org/download.html)
